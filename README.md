@@ -17,9 +17,10 @@
 | [**housing-price-sync**](https://github.com/Klavier-onN/housing-price-sync) | 基于国家统计局（NBS）官方数据的 **70 城新房与二手房价格联动方向分析** | `Python` + `SQLite` 数据管线与多维度对比分析 |
 | [**cate-uplift-lab**](https://github.com/Klavier-onN/cate-uplift-lab) | 非随机干预与高维协变量下的 **异质处理效应（CATE）与 Uplift 排序评估**（8 种估计器 + Cinelli-Hazlett 敏感性分析） | 识别假设诊断（Positivity / SMD / ESS）、61 项单元测试 |
 
-#### 2. 应用统计与不确定性量化
+#### 2. 应用统计、精算定价与不确定性量化
 | 项目 | 核心方法与验证 |
 | :--- | :--- |
+| [**actuarial-pricing-lab**](https://github.com/Klavier-onN/actuarial-pricing-lab) | 67.8 万张法国车险保单频率-严重度建模（DuckDB SQL 对账、Poisson/NB×Gamma、Tweedie、CatBoost+SHAP、GPD 尾部风险与[在线交互看板](https://klavier-onn.github.io/actuarial-pricing-lab/reports/dashboard.html)） |
 | [**regression-diagnostics**](https://github.com/Klavier-onN/regression-diagnostics) | 纯 `NumPy` QR 分解手写 OLS 诊断引擎（VIF / Cook's D / BP / RESET / HC3 稳健标准误）与 800 次蒙特卡洛覆盖率验证 |
 | [**spatiotemporal-conformal-uq**](https://github.com/Klavier-onN/spatiotemporal-conformal-uq) | 时空分布偏移与重尾噪声下的 **Conformal Prediction** 可复现基准（含 `uv` 锁定、GitHub Actions CI、`ruff` / `mypy`） |
 
