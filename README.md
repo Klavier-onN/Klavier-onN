@@ -12,6 +12,7 @@
 #### 1. 商业分析、增长实验与因果策略
 | 项目 | 业务场景与核心方法 | 工程与验证亮点 |
 | :--- | :--- | :--- |
+| [**llm-eval-lab**](https://github.com/Klavier-onN/llm-eval-lab) | 200 题真实 **GSM8K 提示词评测**（GLM-4.7-Flash，Cluster Bootstrap +53.5pp）与 **60 对人工盲审 / 双向 LLM-as-a-Judge 审计**（25% 换序翻转、留出集校准验证） | DuckDB SQL 指标层、盲审标注页、McNemar/延迟/成本 CI 回归门禁 |
 | [**retail-analytics**](https://github.com/Klavier-onN/retail-analytics) | 基于 UCI 54 万行电商明细的 **数据质量审计、SQLite 指标建模、Cohort 留存、RFM 分层与时间切分（OOT）复购预测** | 严格防时间泄漏 SQL、12 项全量数据对账断言、11 项单元测试、6 场景敏感性检验 |
 | [**ab-causal-growth-lab**](https://github.com/Klavier-onN/ab-causal-growth-lab) | **A/B 实验**（CUPED 方差缩减 / Delta Method）、**观测因果推断**（PSM / AIPW / DID）与 **DML Uplift ROI 策略优化** | 端到端模块化流水线、`SQL` + `pytest` + `Streamlit` 交互看板 |
 | [**housing-price-sync**](https://github.com/Klavier-onN/housing-price-sync) | 基于国家统计局（NBS）官方数据的 **70 城新房与二手房价格联动方向分析** | `Python` + `SQLite` 数据管线与多维度对比分析 |
